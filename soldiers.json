@@ -1,1 +1,17 @@
-[]
+[
+    {
+        "id": 1,
+        "full_name": "Loopy",
+        "personal_number": 3681
+    },
+    {
+        "id": 2,
+        "full_name": "Abu",
+        "personal_number": 126
+    },
+    {
+        "id": 3,
+        "full_name": "Mishel",
+        "personal_number": 4133
+    }
+]
